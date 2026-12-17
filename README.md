@@ -59,9 +59,6 @@ class James:
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=James-push&theme=github-dark-blue&hide_border=true" />
 </p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=James-push&theme=github-compact&hide_border=true" />
-</p>
 
 <!-- Contribution snake (Platane/snk — needs .github/workflows/snake.yml in this repo) -->
 <p align="center">
