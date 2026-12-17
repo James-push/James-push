@@ -1,112 +1,73 @@
-# Hi, I'm James 👋
+<!-- ============ HERO (banner idea from kyechan99 / capsule-render profiles) ============ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:66B2FF&height=180&section=header&text=James&fontColor=ffffff&fontSize=48&animation=fadeIn&fontAlignY=35" />
+</p>
 
-**Full-Stack & Mobile Developer | Automation & Cloud Solutions**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=66B2FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Mobile+Developer;Automation+Engineer;System+Administrator" alt="Typing SVG" />
+</p>
 
-I build modern web and mobile applications, automate workflows, and develop practical solutions that improve efficiency and solve real-world problems.
-
-[![GitHub](https://img.shields.io/badge/GitHub-James--push-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/James-push)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-0078D4?style=flat-square&logo=gmail&logoColor=white)](mailto:jssjmssantos@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=James-push&label=Profile+Views&color=64748b&style=flat-square)
+<!-- ============ BADGES / CONTACT (pattern from DenverCoder1 / abhisheknaiidu) ============ -->
+<p align="center">
+  <a href="https://github.com/James-push"><img src="https://img.shields.io/badge/GitHub-James--push-30363d?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=James-push&style=for-the-badge&color=66B2FF&label=Profile+Views" />
+</p>
 
 ---
 
-## About Me
-
-I'm an independent developer passionate about building efficient, scalable, and user-friendly applications.
-
-- **Full-Stack Development:** Building responsive websites, web applications, and backend systems.
-- **Mobile Development:** Creating cross-platform and native Android applications.
-- **Automation:** Developing scripts and automated workflows to reduce repetitive tasks.
-- **Cloud & Infrastructure:** Working with databases, deployment platforms, and development environments.
-- **My Approach:** Clean architecture, performance optimization, maintainability, and continuous learning.
-
-## Technologies & Tools
-
-### Programming Languages
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" title="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" height="42" alt="Python" title="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="42" height="42" alt="PHP" title="PHP"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" width="42" height="42" alt="Dart" title="Dart"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="42" height="42" alt="Java" title="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="42" height="42" alt="Kotlin" title="Kotlin"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" title="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" title="CSS3"/>
-</p>
-
-### Web & Mobile Development
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React" title="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="42" height="42" alt="Next.js" title="Next.js"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="42" height="42" alt="Flutter" title="Flutter"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original.svg" width="42" height="42" alt="Android" title="Android"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" title="Node.js"/>
-</p>
-
-### Databases & Cloud Services
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="42" height="42" alt="SQLite" title="SQLite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL" title="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="42" height="42" alt="Firebase" title="Firebase"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="42" height="42" alt="Supabase" title="Supabase"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" width="42" height="42" alt="Vercel" title="Vercel"/>
-</p>
-
-### Automation & Productivity
-
-<p>
-  <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="42" height="42" alt="n8n" title="n8n"/>
-  <img src="https://cdn.simpleicons.org/powerautomate/0066FF" width="42" height="42" alt="Power Automate" title="Power Automate"/>
-  <img src="https://cdn.simpleicons.org/microsoft365/D83B01" width="42" height="42" alt="Microsoft 365" title="Microsoft 365"/>
-</p>
-
-### Development Tools & Infrastructure
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" title="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="42" height="42" alt="GitHub" title="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" title="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="42" height="42" alt="Linux" title="Linux"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="42" height="42" alt="Bash" title="Bash"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="42" height="42" alt="Postman" title="Postman"/>
-</p>
-
-## Featured Projects
-
-### TRIKE — Tricycle Ride-Hailing Application
-
-An Android-based ride-hailing application designed for local communities and Tricycle Operators and Drivers Associations (TODA).
-
-**Focus:** Android Development · Booking Systems · Local Transportation
-
-### School & OJT Projects
-
-A collection of academic and professional training projects involving web applications, mobile development, automation scripts, and internal productivity tools.
-
-**Focus:** Full-Stack Development · Mobile Applications · Automation
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=James-push&show_icons=true&hide_border=true&theme=transparent" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=James-push&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top Languages"/>
-</p>
-
-## Connect With Me
-
-I'm always open to collaborating, exploring new technologies, and working on meaningful projects.
-
-- **GitHub:** [James-push](https://github.com/James-push)
-- **Email:** [jssjmssantos@gmail.com](mailto:jssjmssantos@gmail.com)
+### About Me
+<!-- Code-style intro (pattern from rahuldkjain / many top profiles) -->
+```python
+class James:
+    role      = ["Full Stack Developer", "Automation Engineer", "System Administrator"]
+    building  = ["Ticketing & monitoring systems", "Flutter mobile apps", "Python automation"]
+    learning  = ["Design systems", "AI agents"]
+```
 
 ---
 
+### Tech Stack
+
 <p align="center">
-  <i>Building practical solutions, one project at a time.</i>
+  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,django,pytorch,selenium,opencv,qt,powershell,bash,react,nextjs,js,typescript,html,css,tailwind,php,laravel,flutter,dart,mysql,postgres,sqlite,mongodb,supabase,docker,vercel,githubactions,linux,ubuntu,git,github,vscode,pycharm,eclipse,postman,figma,notion,obsidian,discord&perline=14" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/WAMP%20%2F%20XAMPP-30363d?style=for-the-badge&logo=apache&logoColor=white" />
+  <img src="https://img.shields.io/badge/System%20Administrator-2f81f7?style=for-the-badge&logo=windowsterminal&logoColor=white" />
+  <img src="https://img.shields.io/badge/Batchfile-30363d?style=for-the-badge&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Automation%20Engineer-2f81f7?style=for-the-badge&logo=githubactions&logoColor=white" />
+</p>
+
+---
+
+### Featured Projects
+<p align="center">
+  <a href="https://github.com/James-push/Python-System-Utility-Toolkit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=James-push&repo=Python-System-Utility-Toolkit&theme=github_dark&hide_border=true" /></a>
+  <a href="https://github.com/James-push/web-app-design"><img src="https://github-readme-stats.vercel.app/api/pin/?username=James-push&repo=web-app-design&theme=github_dark&hide_border=true" /></a>
+  <a href="https://github.com/James-push/ticketing-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=James-push&repo=ticketing-system&theme=github_dark&hide_border=true" /></a>
+  <a href="https://github.com/James-push/Webcam-Transition"><img src="https://github-readme-stats.vercel.app/api/pin/?username=James-push&repo=Webcam-Transition&theme=github_dark&hide_border=true" /></a>
+</p>
+
+---
+
+### GitHub Analytics
+<p align="center">
+  <img height="165" src="https://github-stats-alpha.vercel.app/api?username=James-push&cc=0d1117&tc=ffffff&ic=66B2FF&bc=30363d" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=James-push&theme=github_dark" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=James-push&theme=github-dark-blue&hide_border=true" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=James-push&theme=github-compact&hide_border=true" />
+</p>
+
+<!-- Contribution snake (Platane/snk — needs .github/workflows/snake.yml in this repo) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/James-push/James-push/output/github-contribution-grid-snake-dark.svg" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:66B2FF,100:0d1117&height=100&section=footer" />
 </p>
