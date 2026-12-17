@@ -29,20 +29,45 @@ class James:
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,powershell,bash,react,nextjs,js,typescript,html,css,tailwind,php,laravel,flutter,dart,mysql,postgres,sqlite,mongodb,supabase,docker,vercel,githubactions,linux,ubuntu,git,github,vscode,eclipse,postman,figma,notion,obsidian,discord&perline=14" /><br/>
+  <img src="https://skillicons.dev/icons?i=python" width="48" />
+  <img src="https://skillicons.dev/icons?i=flask" width="48" />
+  <img src="https://skillicons.dev/icons?i=fastapi" width="48" />
+  <img src="https://skillicons.dev/icons?i=powershell" width="48" />
+  <img src="https://skillicons.dev/icons?i=bash" width="48" />
+  <img src="https://skillicons.dev/icons?i=react" width="48" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" />
+  <img src="https://skillicons.dev/icons?i=typescript" width="48" />
+  <img src="https://skillicons.dev/icons?i=html" width="48" />
+  <img src="https://skillicons.dev/icons?i=css" width="48" />
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" />
+  <img src="https://skillicons.dev/icons?i=php" width="48" />
+  <img src="https://skillicons.dev/icons?i=laravel" width="48" />
+  <img src="https://skillicons.dev/icons?i=flutter" width="48" />
+  <img src="https://skillicons.dev/icons?i=dart" width="48" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" />
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" />
+  <img src="https://skillicons.dev/icons?i=sqlite" width="48" />
+  <img src="https://skillicons.dev/icons?i=mongodb" width="48" />
+  <img src="https://skillicons.dev/icons?i=supabase" width="48" />
+  <img src="https://skillicons.dev/icons?i=docker" width="48" />
+  <img src="https://skillicons.dev/icons?i=vercel" width="48" />
+  <img src="https://skillicons.dev/icons?i=githubactions" width="48" />
+  <img src="https://skillicons.dev/icons?i=linux" width="48" />
+  <img src="https://skillicons.dev/icons?i=ubuntu" width="48" />
+  <img src="https://skillicons.dev/icons?i=git" width="48" />
+  <img src="https://skillicons.dev/icons?i=github" width="48" />
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" />
+  <img src="https://skillicons.dev/icons?i=eclipse" width="48" />
+  <img src="https://skillicons.dev/icons?i=postman" width="48" />
+  <img src="https://skillicons.dev/icons?i=figma" width="48" />
+  <img src="https://skillicons.dev/icons?i=notion" width="48" />
+  <img src="https://skillicons.dev/icons?i=obsidian" width="48" />
+  <img src="https://skillicons.dev/icons?i=discord" width="48" />
   <img src="assets/claudecode.svg" width="48" />
   <img src="assets/codex.svg" width="48" />
   <img src="assets/n8n.svg" width="48" />
   <img src="assets/hermes.svg" width="48" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-30363d?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-2f81f7?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/WAMP%20%2F%20XAMPP-30363d?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/System%20Administrator-2f81f7?style=for-the-badge&logo=windowsterminal&logoColor=white" />
-  <img src="https://img.shields.io/badge/Batchfile-30363d?style=for-the-badge&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Automation%20Engineer-2f81f7?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
 ---
