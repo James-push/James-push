@@ -29,15 +29,16 @@ class James:
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,powershell,bash,react,nextjs,js,typescript,html,css,tailwind,php,laravel,flutter,dart,mysql,postgres,sqlite,mongodb,supabase,docker,vercel,githubactions,linux,ubuntu,git,github,vscode,eclipse,postman,figma,notion,obsidian,discord&perline=14" />
+  <img src="https://skillicons.dev/icons?i=python,flask,fastapi,powershell,bash,react,nextjs,js,typescript,html,css,tailwind,php,laravel,flutter,dart,mysql,postgres,sqlite,mongodb,supabase,docker,vercel,githubactions,linux,ubuntu,git,github,vscode,eclipse,postman,figma,notion,obsidian,discord&perline=14" /><br/>
+  <img src="assets/claudecode.svg" width="48" />
+  <img src="assets/codex.svg" width="48" />
+  <img src="assets/n8n.svg" width="48" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
   <img src="https://img.shields.io/badge/ChatGPT-30363d?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Gemini-2f81f7?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Hermes-30363d?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/WAMP%20%2F%20XAMPP-30363d?style=for-the-badge&logo=apache&logoColor=white" />
   <img src="https://img.shields.io/badge/System%20Administrator-2f81f7?style=for-the-badge&logo=windowsterminal&logoColor=white" />
   <img src="https://img.shields.io/badge/Batchfile-30363d?style=for-the-badge&logo=windows&logoColor=white" />
